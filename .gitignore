@@ -1,0 +1,4 @@
+contract-env/
+__pycache__/
+*.pyc
+Output_clauses.json
